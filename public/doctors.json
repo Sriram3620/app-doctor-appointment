@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Ramesh Kumar",
+    "specialization": "Cardiologist",
+    "image": "https://kumaranmedical.com/wp-content/uploads/2022/04/Dr.-Ramesh-kumar.jpg",
+    "available": true,
+    "bio": "15+ years of experience in heart-related treatments and cardiac care."
+  },
+  {
+    "id": 2,
+    "name": "Dr. Meena Iyer",
+    "specialization": "Dermatologist",
+    "image": "https://reputation-com-enterprise-prod.s3.us-east-1.amazonaws.com/enterprise-assets/1569162345202_Iyer_Meena_dpi72_4x5.jpg",
+    "available": false,
+    "bio": "Expert in skin care, acne treatments, and cosmetic dermatology."
+  },
+  {
+    "id": 3,
+    "name": "Dr. Arjun Raj",
+    "specialization": "Neurologist",
+    "image": "https://directory.seas.upenn.edu/wp-content/uploads/2020/03/raj-arjun-e1710770592731.jpg",
+    "available": true,
+    "bio": "Specialized in neurological disorders and brain surgeries."
+  },
+  {
+    "id": 4,
+    "name": "Dr. Kavitha Selvam",
+    "specialization": "Pediatrician",
+    "image": "https://www.berwickspecialists.com.au/__static/453c224122f27c6b6927b6d44b95452f/dsc-02290-2-2(2).jpg",
+    "available": true,
+    "bio": "Loves treating children with a gentle and empathetic approach."
+  },
+  {
+    "id": 5,
+    "name": "Dr. Ahmed Nazeer",
+    "specialization": "Orthopedic Surgeon",
+    "image": "https://www.desertorthocenter.com/images/sar-ahmed.jpg",
+    "available": false,
+    "bio": "Focused on joint replacements and sports injuries recovery."
+  },
+  {
+    "id": 6,
+    "name": "Dr. Swathi Menon",
+    "specialization": "Gynecologist",
+    "image": "https://imagesx.practo.com/providers/dr-m-swathi-gynecologist-hyderabad-fc41b837-2a62-45cf-9b59-041262ae5da8.jpg?i_type=t_70x70-4x-webp",
+    "available": true,
+    "bio": "Experienced in women’s health, pregnancy, and reproductive care."
+  }
+]
