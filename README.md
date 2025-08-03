@@ -65,7 +65,28 @@ A responsive and modern React.js web application that allows users to view docto
 
 1. **Clone the repo**
 ```bash
-git clone https://github.com/your-username/healthcare-booking.git
+git clone git clone https://github.com/your-username/healthcare-booking.git
+cd healthcare-booking
+
+npm install
+
+npm start
+
+http://localhost:3000
+
+⚙️ Challenges Faced
+
+Handling UI states like loading, empty search results
+
+Responsive layout on small screens
+
+Managing multiple UI enhancements together
+
+👨‍💻 Author
+Sriram
+Final Year – Electrical and Electronics Engineering
+📍 Trichy, Tamil Nadu
+🛠️ MERN Stack | React.js | Node.js
 cd healthcare-booking
 
 npm install
